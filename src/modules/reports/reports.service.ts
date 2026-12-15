@@ -384,9 +384,14 @@ export class ReportsService {
       reason: l.reason || 'Leave Approved',
     }));
 
+    const studentUserCount = await this.userModel.countDocuments({
+      user_type: { $regex: /^student$/i },
+    });
+    const totalStudentsCount = Math.max(enrollments.length || totalEnrollments, studentUserCount);
+
     return {
       totalEnrollments,
-      totalStudents: enrollments.length || totalEnrollments,
+      totalStudents: totalStudentsCount,
       totalEnquiries: totalEnquiriesCount,
       totalCollection,
       totalExpenses,
@@ -411,7 +416,7 @@ export class ReportsService {
 
       // Enhanced MoM & Executive Pulse Metrics
       studentAnalytics: {
-        totalStudents: enrollments.length || totalEnrollments,
+        totalStudents: totalStudentsCount,
         currentMonthNewStudents,
         lastMonthNewStudents,
         studentGrowthRate,

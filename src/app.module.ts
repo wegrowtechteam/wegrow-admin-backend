@@ -18,6 +18,7 @@ import { PayrollModule } from './modules/payroll/payroll.module';
 import { StaffModule } from './modules/staff/staff.module';
 import { ReportsModule } from './modules/reports/reports.module';
 import { CreditsModule } from './modules/credits/credits.module';
+import { ModuleTestsModule } from './modules/module-tests/module-tests.module';
 
 @Module({
   imports: [
@@ -43,6 +44,7 @@ import { CreditsModule } from './modules/credits/credits.module';
     StaffModule,
     ReportsModule,
     CreditsModule,
+    ModuleTestsModule,
   ],
 })
 export class AppModule {}

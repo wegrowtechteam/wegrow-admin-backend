@@ -4,7 +4,11 @@
   "description": "WeGrow Admin Backend with NestJS, MongoDB (Mongoose), and Supabase",
  "scripts": {
   "build": "nest build",
+<<<<<<< HEAD
   "format": "prettier --write \"src/**/*.ts\"",
+=======
+  "format": "prettier --write \"src/*/.ts\"",
+>>>>>>> 6576efe (Add module-tests module and backend updates)
   "start": "node dist/main.js",
   "start:dev": "nest start --watch",
   "start:debug": "nest start --debug --watch",
