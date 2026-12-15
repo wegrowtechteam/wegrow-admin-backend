@@ -2,15 +2,15 @@
   "name": "wegrow-admin-backend",
   "version": "1.0.0",
   "description": "WeGrow Admin Backend with NestJS, MongoDB (Mongoose), and Supabase",
-  "scripts": {
-    "build": "nest build",
-    "format": "prettier --write \"src/**/*.ts\"",
-    "start": "nest start",
-    "start:dev": "nest start --watch",
-    "start:debug": "nest start --debug --watch",
-    "start:prod": "node dist/main",
-    "reset:db": "ts-node src/scripts/reset-db.ts"
-  },
+ "scripts": {
+  "build": "nest build",
+  "format": "prettier --write \"src/**/*.ts\"",
+  "start": "node dist/main.js",
+  "start:dev": "nest start --watch",
+  "start:debug": "nest start --debug --watch",
+  "start:prod": "node dist/main.js",
+  "reset:db": "ts-node src/scripts/reset-db.ts"
+}
   "dependencies": {
     "@nestjs/common": "^10.3.8",
     "@nestjs/config": "^3.2.2",
